@@ -23,3 +23,19 @@ a{color:#0b6c6e}
 .code{background:var(--ink);color:#d8e6ee;border-radius:.75rem;padding:1rem;font-size:.9rem;overflow-x:auto}
 .filters .btn.active{background:var(--ink);color:#fff}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.dot,.cursor{animation:none}.proj:hover{transform:none}}
+.site-nav{background:rgba(255,255,255,.88)!important;-webkit-backdrop-filter:saturate(180%) blur(10px);backdrop-filter:saturate(180%) blur(10px);transition:padding .25s,box-shadow .25s}
+.site-nav.scrolled{padding-top:.4rem!important;padding-bottom:.4rem!important;box-shadow:0 6px 24px rgba(16,36,58,.1)}
+.scroll-line{position:absolute;left:0;right:0;bottom:0;height:3px;pointer-events:none}
+.scroll-line span{display:block;position:relative;height:100%;width:0;background:linear-gradient(90deg,#0f8b8d,#1b3a6b)}
+.scroll-line span:after{content:"";position:absolute;right:-5px;top:-3px;width:9px;height:9px;border-radius:50%;background:#5fd3d5;box-shadow:0 0 10px 3px rgba(95,211,213,.8)}
+.site-nav .navbar-nav{position:relative}.site-nav .nav-item{position:relative;z-index:1}
+.site-nav .nav-x{display:flex;align-items:center;gap:.45rem;padding:.55rem 1rem!important;border-radius:2rem;color:#1f3340!important}
+.site-nav .nav-x:hover,.site-nav .nav-x.active{color:#0b6c6e!important}
+.nav-x i{display:inline-block;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.nav-x:hover i{transform:translateY(-3px) rotate(-12deg) scale(1.2)}
+.nav-x.active i{animation:pop .7s .3s backwards}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.4) rotate(10deg)}100%{transform:none}}
+.nav-glider{display:none;list-style:none;position:absolute;top:0;left:0;height:100%;border-radius:2rem;background:rgba(15,139,141,.13);pointer-events:none;transition:transform .35s cubic-bezier(.3,1.4,.5,1),width .35s,opacity .2s}
+@media (min-width:992px){.nav-glider{display:block}}
+@media (max-width:991.98px){.site-nav .nav-x:hover{background:rgba(15,139,141,.1)}}
+@media (prefers-reduced-motion:reduce){.site-nav,.nav-glider,.nav-x i{transition:none!important}.nav-x.active i{animation:none}.nav-x:hover i{transform:none}}

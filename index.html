@@ -34,21 +34,22 @@ html.intro-on .intro{display:flex}
 <body class="d-flex flex-column h-100 bg-light">
 <div class="intro" id="intro"><div class="intro-term" aria-hidden="true"><span class="l" style="--n:24;animation-duration:0.6s;animation-delay:0.3s;animation-timing-function:steps(24)"><span class="p">$</span> ping luchleb.github.io</span><span class="l" style="--n:33;animation-duration:0.83s;animation-delay:1.0s;animation-timing-function:steps(33)">64 octets reçus · ttl=64 · 0,8 ms</span><span class="l" style="--n:21;animation-duration:0.53s;animation-delay:1.9s;animation-timing-function:steps(21)"><span class="p">$</span> ssh lucas@portfolio</span><span class="l ok" style="--n:20;animation-duration:0.5s;animation-delay:2.5s;animation-timing-function:steps(20)">Connexion établie ✔</span></div><div class="intro-name" aria-hidden="true"><span class="intro-acc">Lucas</span> Chlebicki</div><div class="intro-sub" aria-hidden="true">Étudiant en BUT Réseaux et Télécommunications</div><button type="button" class="intro-skip" id="intro-skip">Passer l’intro</button></div>
 <main class="flex-shrink-0">
-<nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
-<div class="container px-5">
-<a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Lucas Chlebicki</span></a>
+<nav class="navbar navbar-expand-lg navbar-light sticky-top site-nav py-3" id="nav">
+<div class="container-fluid px-4 px-lg-5">
+<a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Lucas Chlebicki</span><span class="cursor text-primary">_</span></a>
 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-<li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
-<li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
-<li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
-<li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder" id="navlist">
+<li class="nav-item"><a class="nav-link nav-x active" aria-current="page" href="index.html"><i class="bi bi-house"></i><span>Accueil</span></a></li>
+<li class="nav-item"><a class="nav-link nav-x" href="cv.html"><i class="bi bi-person"></i><span>CV</span></a></li>
+<li class="nav-item"><a class="nav-link nav-x" href="portfolio.html"><i class="bi bi-briefcase"></i><span>Portfolio</span></a></li>
+<li class="nav-item"><a class="nav-link nav-x" href="projets.html"><i class="bi bi-boxes"></i><span>Projets</span></a></li>
 </ul></div>
 </div>
+<div class="scroll-line" id="scrollLine" aria-hidden="true"><span></span></div>
 </nav>
 <header class="hero py-5"><div class="container px-5 py-4"><div class="row gx-5 align-items-center">
 <div class="col-lg-7"><span class="status-pill mb-4 d-inline-flex align-items-center"><span class="dot me-2"></span>Recherche une alternance en administration réseaux dès la rentrée 2027</span>
-<h1 class="display-3 fw-bolder mb-3">Lucas<span class="text-gradient d-inline">CHLEBICKI</span>.</h1>
+<h1 class="display-3 fw-bolder mb-3">Salut, je suis <span class="text-gradient d-inline">Lucas</span>.</h1>
 <p class="lead text-muted mb-4">Étudiant en BUT Réseaux et Télécommunications à l’IUT de Béthune, passionné par <strong id="roles" class="text-primary">les réseaux</strong>. Dans mon laboratoire, je monte des serveurs, des domaines et des outils qui servent vraiment.</p>
 <a class="btn btn-primary btn-lg px-5 py-3 fs-6 fw-bolder me-2 mb-2" href="projets.html">Mes projets</a><a class="btn btn-outline-dark btn-lg px-5 py-3 fs-6 fw-bolder mb-2" href="cv.html">Mon CV</a></div>
 <div class="col-lg-5 mt-5 mt-lg-0"><div class="terminal rounded-4 shadow p-4"><div class="tbar"><span></span><span></span><span></span></div><pre class="mb-0"><code><span class="prompt">$</span> whoami
