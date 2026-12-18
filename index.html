@@ -13,6 +13,22 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet">
 <link href="css/styles.css" rel="stylesheet">
 <link href="css/perso.css" rel="stylesheet">
+<style id="intro-css">
+.intro{display:none;position:fixed;inset:0;z-index:2000;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem;color:#d8e6ee;background:#10243a radial-gradient(circle at 1px 1px,rgba(95,211,213,.18) 1px,transparent 0) 0 0/24px 24px;animation:introOut .6s ease 4.6s forwards}
+html.intro-on .intro{display:flex}
+.intro.done{display:none!important}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+.intro-term{width:min(34ch,100%);margin-bottom:2rem;min-height:8rem;font-family:Menlo,Consolas,"Liberation Mono",monospace;font-size:.95rem;line-height:2}
+.intro-term .l{display:block;overflow:hidden;white-space:nowrap;width:0;animation-name:itype;animation-fill-mode:forwards}
+@keyframes itype{to{width:calc(var(--n)*1ch)}}
+.intro .p,.intro-acc{color:#5fd3d5}.intro .ok{color:#28c840}
+.intro-name{font-size:clamp(2rem,7vw,4rem);font-weight:800;color:#fff;text-align:center;opacity:0;transform:translateY(14px);animation:iin .7s ease 3s forwards}
+.intro-sub{color:#9fb8c4;text-align:center;opacity:0;animation:iin .7s ease 3.3s forwards}
+@keyframes iin{to{opacity:1;transform:none}}
+.intro-skip{position:absolute;right:1rem;bottom:1rem;background:transparent;border:1px solid #5fd3d5;color:#5fd3d5;border-radius:2rem;padding:.4rem 1rem;font-weight:700;cursor:pointer}
+.intro-skip:hover,.intro-skip:focus{background:#5fd3d5;color:#10243a}
+@media (prefers-reduced-motion:reduce){.intro{display:none!important}}
+</style>
 <script>try{if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&/(^|\/)(index\.html)?$/.test(location.pathname)){document.documentElement.className+=' intro-on';sessionStorage.setItem('intro','1')}}catch(e){}</script>
 </head>
 <body class="d-flex flex-column h-100 bg-light">
@@ -52,5 +68,6 @@ AD · Asterisk · Docker · Linux
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="perso.js"></script>
+<script>(function(){var it=document.getElementById('intro');if(!it)return;var end=function(){it.classList.add('done');document.documentElement.classList.remove('intro-on')};it.addEventListener('click',end);it.addEventListener('animationend',function(e){if(e.animationName==='introOut')end()});document.addEventListener('keydown',function(e){if(e.key==='Escape')end()})})();</script>
 </body>
 </html>
